@@ -37,7 +37,7 @@ This script is made by me ayzz7
 ## Script
 
 ```lua
-loadstring(game:HttpGet("https://pastefy.app/VKpXX0pO/raw"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ayzz7/Universal-ESP/refs/heads/main/UNIVERSAL%20ESP.lua"))()
 -- https://discord.gg/zWnHw73kR3
 ```
 
