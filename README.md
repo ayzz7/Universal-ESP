@@ -1,31 +1,52 @@
-**ROBLOX UNIVERSAL ESP** 
+# ROBLOX UNIVERSAL ESP
 
 *Features*
 
--Corner Box ESP 
+**Visuals**
 
--Chams ESP
+- Corner Box ESP
+- Chams ESP (always on top, visible through walls)
+- Player Name ESP
 
--Health Chams
+**Chams**
 
--Team Check
+- Health Chams (color changes from red to green based on player health)
+- Color Palette (Red / Green / Blue sliders with live values)
 
--Color Palette
+**Filters**
 
--Player Name ESP
+- Team Check
+- Distance Limit (only players within the selected stud range are shown, adjustable from 50 to 1000 studs)
 
--This script is made by me ayzz7 
+**Menu**
 
--Menu Key: insert
+- Clean, organized menu with plain fonts
+- Draggable menu (drag it from the title bar)
+- Mouse and touch support
+- Menu Key: Insert
+- Unload button (removes the menu and every ESP object, re-executing the script safely replaces the old copy)
+
+**Performance**
+
+- Optimized update loop with cached lookups
+- ESP objects are created once and toggled instead of being recreated
+- Lightweight on FPS, even in full servers
+
+This script is made by me ayzz7
 
 ## Script
+
 ```lua
 loadstring(game:HttpGet("https://pastefy.app/VKpXX0pO/raw"))()
 -- https://discord.gg/zWnHw73kR3
 ```
-## WORKS ON EVERY EXECUTOR ##
+
+## COMPATIBLE WITH MOST EXECUTORS
 
 <img width="793" height="502" alt="image" src="https://github.com/user-attachments/assets/5b1660ed-b516-4601-b9a7-3d56450477c4" />
 
-More coming soon join discord for updates
-```https://discord.gg/zWnHw73kR3```
+More coming soon, join the Discord for updates
+
+```
+https://discord.gg/zWnHw73kR3
+```
